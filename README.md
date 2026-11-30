@@ -14,6 +14,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0031-next-permutation](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0031-next-permutation) |
 | [0041-first-missing-positive](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0041-first-missing-positive) |
 | [0063-unique-paths-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0128-longest-consecutive-sequence) |
@@ -154,6 +155,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | ------- |
 | [0062-unique-paths](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0064-minimum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
@@ -242,4 +244,5 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
