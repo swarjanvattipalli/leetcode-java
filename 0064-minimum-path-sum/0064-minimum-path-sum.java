@@ -25,6 +25,32 @@ class Solution {
             Arrays.fill(i, -1);
         }
 
-        return f(grid, m-1, n-1, dp);
+        dp[0][0] = grid[0][0];
+        for(int i=0;i<m;i++){
+            for(int j=0;j<n;j++){
+                if(i == 0 && j == 0)
+                    continue;
+                
+                int up = grid[i][j];
+                int left = grid[i][j];
+                if(i > 0){
+                    up += dp[i-1][j];
+                }else{
+                    up = Integer.MAX_VALUE;
+                }
+
+                if(j > 0){
+                    left += dp[i][j-1];
+                }else{
+                    left = Integer.MAX_VALUE;
+                }
+
+                dp[i][j] = Math.min(up, left);
+            }
+        }
+
+        return dp[m-1][n-1];
+
+        // return f(grid, m-1, n-1, dp);
     }
 }
