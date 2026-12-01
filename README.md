@@ -28,6 +28,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0268-missing-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0287-find-the-duplicate-number) |
+| [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0560-subarray-sum-equals-k) |
@@ -121,6 +122,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0189-rotate-array](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0287-find-the-duplicate-number) |
+| [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0567-permutation-in-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -132,11 +134,13 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0169-majority-element](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 ## Counting
 |  |
 | ------- |
@@ -214,6 +218,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
