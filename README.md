@@ -33,6 +33,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0496-next-greater-element-i](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0643-maximum-average-subarray-i) |
+| [0860-lemonade-change](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0930-binary-subarrays-with-sum) |
@@ -141,6 +142,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | ------- |
 | [0011-container-with-most-water](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0860-lemonade-change) |
 ## Counting
 |  |
 | ------- |
