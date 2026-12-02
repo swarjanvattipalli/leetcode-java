@@ -33,6 +33,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0496-next-greater-element-i) |
+| [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0643-maximum-average-subarray-i) |
 | [0860-lemonade-change](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0860-lemonade-change) |
@@ -172,6 +173,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0064-minimum-path-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0064-minimum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
 ## Combinatorics
 |  |
@@ -260,4 +262,12 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | ------- |
 | [0063-unique-paths-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0064-minimum-path-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
