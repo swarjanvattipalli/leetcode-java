@@ -30,6 +30,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0268-missing-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0287-find-the-duplicate-number) |
+| [0435-non-overlapping-intervals](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0496-next-greater-element-i) |
@@ -138,6 +139,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0169-majority-element](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
@@ -146,6 +148,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0011-container-with-most-water](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0860-lemonade-change) |
 ## Counting
@@ -172,6 +175,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0063-unique-paths-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0064-minimum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0152-maximum-product-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
