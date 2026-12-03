@@ -15,6 +15,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0041-first-missing-positive](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0075-sort-colors) |
