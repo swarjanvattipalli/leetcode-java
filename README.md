@@ -112,6 +112,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0438-find-all-anagrams-in-a-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
+| [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/swarjanvattipalli/leetcode-java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Two Pointers
 |  |
@@ -151,6 +152,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0055-jump-game](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0455-assign-cookies) |
+| [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0860-lemonade-change) |
 ## Counting
 |  |
@@ -180,6 +182,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0509-fibonacci-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
+| [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
 ## Combinatorics
 |  |
 | ------- |
@@ -242,6 +245,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0496-next-greater-element-i) |
+| [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -275,4 +279,8 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
