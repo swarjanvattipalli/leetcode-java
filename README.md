@@ -114,6 +114,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0567-permutation-in-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
+| [1143-longest-common-subsequence](https://github.com/swarjanvattipalli/leetcode-java/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/swarjanvattipalli/leetcode-java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Two Pointers
 |  |
@@ -185,6 +186,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
+| [1143-longest-common-subsequence](https://github.com/swarjanvattipalli/leetcode-java/tree/master/1143-longest-common-subsequence) |
 ## Combinatorics
 |  |
 | ------- |
@@ -193,6 +195,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
+| [1143-longest-common-subsequence](https://github.com/swarjanvattipalli/leetcode-java/tree/master/1143-longest-common-subsequence) |
 ## Enumeration
 |  |
 | ------- |
