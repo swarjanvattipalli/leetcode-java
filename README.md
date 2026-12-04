@@ -111,6 +111,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0242-valid-anagram](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0516-longest-palindromic-subsequence](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
@@ -183,6 +184,7 @@ A collection of Java solutions for LeetCode problems, automatically synced using
 | [0152-maximum-product-subarray](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/swarjanvattipalli/leetcode-java/tree/master/0678-valid-parenthesis-string) |
