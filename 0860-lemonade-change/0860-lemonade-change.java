@@ -3,7 +3,7 @@ class Solution {
         int five = 0;
         int ten = 0;
 
-        for(int i:bills){
+        for(int i: bills){
             if(i == 20){
                 if(ten >= 1 && five >= 1){
                     ten--;
