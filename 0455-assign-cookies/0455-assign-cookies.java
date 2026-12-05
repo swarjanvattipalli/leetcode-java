@@ -3,17 +3,16 @@ class Solution {
         Arrays.sort(g);
         Arrays.sort(s);
 
-        int m = s.length;
         int l = 0;
         int r = 0;
-        while(l < s.length && r < g.length){
-            if(s[l] >= g[r]){
-                r++;
-            }
 
+        while(l < s.length && r < g.length){
+            if(g[r] <= s[l]){
+                r = r+1;
+            }
             l = l+1;
         }
 
         return r;
-    }
+   }
 }
