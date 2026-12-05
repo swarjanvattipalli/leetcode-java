@@ -3,11 +3,11 @@ class Solution {
         int minOpen = 0;
         int maxOpen = 0;
 
-        for(char ch: s.toCharArray()){
-            if(ch == '('){
+        for(char c : s.toCharArray()){
+            if(c == '('){
                 minOpen++;
                 maxOpen++;
-            }else if(ch == ')'){
+            }else if(c == ')'){
                 minOpen--;
                 maxOpen--;
             }else{
@@ -19,7 +19,7 @@ class Solution {
                 return false;
             }
 
-            minOpen = Math.max(0, minOpen);
+            minOpen = Math.max(minOpen, 0);
         }
 
         return minOpen == 0;
